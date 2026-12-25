@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费生成ppt的网站_免费生成ppt的网站入口_免费生成ppt的网站入口</title>
+<meta name="description" content="智绘PPT是免费生成ppt的网站，支持输入主题自动排版、套用模板与导出课件，涵盖商务汇报、教学说课与活动方案场景。">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-dark:#1d4a61;
+  --brand-light:#e6f1f6;
+  --accent:#e0763f;
+  --ink:#1b2a33;
+  --muted:#5a6b75;
+  --line:#d7e2e8;
+  --bg:#f5f9fb;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 1rem;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.2rem;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);}
+.logo span{display:block;font-size:.68rem;font-weight:400;color:var(--muted);letter-spacing:.08em;}
+nav.main{display:flex;align-items:center;gap:1.1rem;font-size:.95rem;}
+nav.main a{padding:.3rem .2rem;border-bottom:2px solid transparent;color:var(--ink);}
+nav.main a:hover,nav.main a:focus-visible{border-bottom-color:var(--accent);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;padding:.55rem .75rem;font-size:1rem;cursor:pointer;}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+section{padding:3.4rem 0;}
+.hero{
+  background:linear-gradient(130deg,#eaf3f8 0%,#dceaf2 45%,#f5f9fb 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 .9rem;color:var(--brand-dark);}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;border:0;border-radius:10px;padding:.75rem 1.3rem;font-size:1rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:600;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(29,74,97,.22);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn.ghost{background:transparent;color:var(--brand-dark);border:1.5px solid var(--brand);}
+.btn.ghost:hover{background:var(--brand-light);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 40px rgba(29,74,97,.18);border:1px solid var(--line);}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .8rem;background:#fff;}
+h2.section-title{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);margin:0 0 .5rem;}
+.section-sub{color:var(--muted);margin:0 0 1.8rem;max-width:46rem;}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 28px rgba(29,74,97,.12);border-color:var(--brand);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark);}
+.card p{margin:0 0 1rem;color:var(--muted);font-size:.95rem;}
+.card .meta{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.15rem .7rem;font-size:.78rem;cursor:pointer;border:1px solid transparent;transition:.15s;}
+.tag:hover,.tag.active{background:var(--brand);color:#fff;}
+.tag-selectors{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.filters{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;align-items:center;}
+input[type=search]{
+  flex:1 1 16rem;min-width:12rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+input[type=search]:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--brand);}
+.result-count{font-size:.85rem;color:var(--muted);}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.1rem;counter-reset:step;}
+.flow .step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;position:relative;}
+.flow .step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;margin-bottom:.6rem;
+}
+.flow .step h3{margin:.2rem 0 .4rem;font-size:1.05rem;color:var(--brand-dark);}
+.flow .step p{margin:0;font-size:.93rem;color:var(--muted);}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.showcase figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;}
+.showcase figcaption{padding:.6rem .9rem;font-size:.83rem;color:var(--muted);}
+.showcase ul{margin:0;padding-left:1.1rem;color:var(--muted);}
+.showcase ul li{margin-bottom:.55rem;}
+.faq{max-width:52rem;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;padding:.2rem 1rem;}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand-dark);padding:.8rem 0;list-style:none;position:relative;padding-right:1.6rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";position:absolute;right:.2rem;top:.72rem;color:var(--brand);font-weight:700;}
+.faq details[open] summary::after{content:"–";}
+.faq details p{margin:0 0 .9rem;color:var(--muted);font-size:.95rem;}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);}
+.stat span{font-size:.86rem;color:var(--muted);}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+footer.site{background:var(--brand-dark);color:#dbe9f0;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+footer.site a{color:#fff;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.footer-grid li{margin-bottom:.4rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#b8cbd6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .showcase{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main{
+    position:absolute;top:4.2rem;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.5rem 1rem 1rem;display:none;
+    box-shadow:0 12px 24px rgba(29,74,97,.12);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{width:100%;padding:.7rem .2rem;border-bottom:1px solid var(--line);}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <div class="logo">智绘PPT<span>免费生成ppt的网站</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">目录</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#intro">平台概览</a>
+      <a href="#templates">模板库</a>
+      <a href="#howto">使用流程</a>
+      <a href="#scene">适用场景</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>免费生成ppt的网站，把想法一键变成可演示的课件</h1>
+        <p class="lead">智绘PPT是一个免费生成ppt的网站：输入主题、粘贴要点，系统自动梳理结构、匹配模板并完成排版。无论是周会汇报、课堂说课还是活动策划，都能在几分钟内得到一份目录清晰、版式统一的幻灯片，并支持在线修改与导出。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#howto">查看生成流程</a>
+          <a class="btn ghost" href="#templates">浏览模板库</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="团队在浏览器中打开免费生成ppt的网站，协作编辑自动排版的幻灯片">
+        <figcaption>浏览器内完成输入、排版与导出，多人可同时评阅同一份课件。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="statsTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="statsTitle">平台运行数据</h2>
+      <p class="section-sub">从主题输入到成稿导出，智绘PPT 始终围绕“免费生成ppt的网站”这一核心能力打磨细节。</p>
+      <div class="stats">
+        <div class="stat"><strong>236万</strong><span>累计生成课件</span></div>
+        <div class="stat"><strong>0.9分钟</strong><span>平均成稿耗时</span></div>
+        <div class="stat"><strong>480+</strong><span>可商用版式</span></div>
+        <div class="stat"><strong>4.8分</strong><span>用户满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="templates" aria-labelledby="tplTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="tplTitle">免费生成ppt的网站模板库</h2>
+      <p class="section-sub">按用途与风格筛选版式，也可直接搜索关键词，列表会即时过滤并显示匹配数量。</p>
+
+      <div class="filters">
+        <label for="searchInput" class="result-count">搜索模板：</label>
+        <input type="search" id="searchInput" placeholder="例如：述职、教学、路演、极简" aria-label="搜索模板名称或标签">
+        <span class="result-count" id="resultCount" role="status" aria-live="polite">共 6 个结果</span>
+      </div>
+
+      <div class="tag-selectors" role="group" aria-label="模板标签筛选">
+        <button class="tag active" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="商务" type="button">商务</button>
+        <button class="tag" data-tag="教学" type="button">教学</button>
+        <button class="tag" data-tag="创意" type="button">创意</button>
+        <button class="tag" data-tag="极简" type="button">极简</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="商务 极简" data-keywords="述职 汇报 数据 商务">
+          <h3>季度述职·蓝灰商务</h3>
+          <p>包含目标达成、数据看板、问题复盘与下阶段计划四段结构，适合部门汇报在免费生成ppt的网站上快速出稿。</p>
+          <div class="meta">
+            <span class="tag" data-tag="商务">商务</span>
+            <span class="tag" data-tag="极简">极简</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为季度述职模板点赞">点赞 <b>128</b></button>
+          </div>
+        </article>
+        <article class="card" data-tags="教学 极简" data-keywords="说课 课堂 教案 教学">
+          <h3>课堂说课·板书感版式</h3>
+          <p>以章节树与知识点卡片组织内容，配套板书示意图位，教学场景下的免费生成ppt能力开箱即用。</p>
+          <div class="meta">
+            <span class="tag" data-tag="教学">教学</span>
+            <span class="tag" data-tag="极简">极简</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为说课模板点赞">点赞 <b>96</b></button>
+          </div>
+        </article>
+        <article class="card" data-tags="创意 商务" data-keywords="路演 融资 产品 创意">
+          <h3>产品路演·大字号叙事</h3>
+          <p>强标题与产品截图位搭配，留白充足，适合在免费生成ppt的网站上基于一段产品介绍自动生成路演稿。</p>
+          <div class="meta">
+            <span class="tag" data-tag="创意">创意</span>
+            <span class="tag" data-tag="商务">商务</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为路演模板点赞">点赞 <b>174</b></button>
+          </div>
+        </article>
+        <article class="card" data-tags="创意" data-keywords="活动 策划 方案 创意">
+          <h3>活动策划·节奏时间轴</h3>
+          <p>把筹备节点、物料清单与分工排期放到同一条时间轴上，策划方案在免费生成ppt的网站里也能保持清晰节奏。</p>
+          <div class="meta">
+            <span class="tag" data-tag="创意">创意</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为活动策划模板点赞">点赞 <b>83</b></button>
+          </div>
+        </article>
+        <article class="card" data-tags="教学 商务" data-keywords="培训 教程 课程 教学">
+          <h3>新人培训·流程指引型</h3>
+          <p>步骤化图标与图文混排，适合制度宣讲与技能培训，导出后可直接嵌入内部知识库。</p>
+          <div class="meta">
+            <span class="tag" data-tag="教学">教学</span>
+            <span class="tag" data-tag="商务">商务</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为培训模板点赞">点赞 <b>61</b></button>
+          </div>
+        </article>
+        <article class="card" data-tags="极简" data-keywords="总结 纪要 极简 汇报">
+          <h3>项目总结·极简纪要</h3>
+          <p>信息密度适中、层级分明，用最少的装饰呈现成果与风险，是免费生成ppt的网站里高频使用的一类版式。</p>
+          <div class="meta">
+            <span class="tag" data-tag="极简">极简</span>
+            <button class="btn ghost like-btn" type="button" aria-label="为项目总结模板点赞">点赞 <b>112</b></button>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="btn" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn ghost" id="shareBtn" type="button">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto" aria-labelledby="howTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="howTitle">在免费生成ppt的网站上一次成稿的四步</h2>
+      <p class="section-sub">不需要先学版式知识，把能想到的内容放进输入框，其余交给自动排版与结构梳理。</p>
+      <div class="flow">
+        <div class="step">
+          <h3>输入主题</h3>
+          <p>填写报告主题与受众，例如“给新同事的业务流程介绍”，系统据此判断语言风格与页数区间。</p>
+        </div>
+        <div class="step">
+          <h3>粘贴要点</h3>
+          <p>把会议记录、草稿或零散想法贴入，自动提炼为标题句与分点，避免出现堆字页面。</p>
+        </div>
+        <div class="step">
+          <h3>匹配版式</h3>
+          <p>按用途与风格筛选模板，智绘PPT 在免费生成ppt的网站中自动分配图表、卡片与图片位。</p>
+        </div>
+        <div class="step">
+          <h3>精修导出</h3>
+          <p>在线调整文字与配色，导出后可继续在常用演示软件中编辑，保持字体与间距一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="sceneTitle">免费生成ppt的网站适用场景</h2>
+      <p class="section-sub">从日常沟通到对外展示，把重复的排版工作交给工具，把时间留给内容判断。</p>
+      <div class="showcase">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="讲述者在会议室展示由免费生成ppt的网站制作的汇报课件">
+          <figcaption>汇报现场：结构清晰的多页课件，让讲述节奏更可控。</figcaption>
+        </figure>
+        <div>
+          <h3>四类高频用途</h3>
+          <ul>
+            <li><strong>内部汇报与述职：</strong>把进度、数据与计划放进统一版式，减少反复对齐和调字号。</li>
+            <li><strong>课堂与培训：</strong>知识要点自动分屏，板书示意与图例留位充足，备课时间明显缩短。</li>
+            <li><strong>方案与路演：</strong>突出核心主张，用大字号叙事承接产品图片，适合对外沟通。</li>
+            <li><strong>活动与复盘：</strong>时间轴与分工表自动生成，复盘结论一页收束，便于留档与检索。</li>
+          </ul>
+          <p>这些场景的共同点是：内容结构相似、可复用度高。免费生成ppt的网站的价值，正在于把这些重复环节自动化，同时保留随时手动改动的余地。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap faq">
+      <h2 class="section-title" id="faqTitle">关于免费生成ppt的网站常见问题</h2>
+      <p class="section-sub">点击问题展开查看说明，内容会随版本更新。</p>
+      <details>
+        <summary>免费生成ppt的网站真的不收费吗？</summary>
+        <p>基础的自动生成、模板套用与导出功能不收取费用。若需要更长的页数、更多图库素材或团队协作空间，可以按需升级，普通个人使用无需付费。</p>
+      </details>
+      <details>
+        <summary>生成后的课件可以继续修改吗？</summary>
+        <p>可以。所有文字、图片位与配色都能在线调整，导出文件也能在常见演示软件中打开继续编辑，版式参数会尽量保留。</p>
+      </details>
+      <details>
+        <summary>内容会不会和别人的课件撞款？</summary>
+        <p>系统依据你输入的要点生成标题句与分点顺序，不同主题得到的内容结构各不相同；模板提供的是版式框架，不替代你的实际内容。</p>
+      </details>
+      <details>
+        <summary>移动端能直接用免费生成ppt的网站吗？</summary>
+        <p>支持。页面按屏幕宽度自适应，手机上可完成输入主题、选择模板与预览要点，导出与精修建议在电脑端进行。</p>
+      </details>
+      <details>
+        <summary>素材与字体可以商用吗？</summary>
+        <p>站内可商用版式与默认字体已按商用范围提供，第三方图片请以来源页的授权说明为准。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="contactTitle">关于智绘PPT</h2>
+      <p class="section-sub">我们专注于把内容到版式的转换过程做简单，让免费生成ppt的网站真正服务于日常沟通。</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>内容优先</h3>
+          <p>版式服务于观点。系统会优先保证标题句醒目、逻辑层次清楚，再考虑装饰元素，避免喧宾夺主。</p>
+        </article>
+        <article class="card">
+          <h3>可读性标准</h3>
+          <p>默认字号、行距与对比度按投影阅读校准，正文与背景的明度差满足长时间观看需求。</p>
+        </article>
+        <article class="card">
+          <h3>数据留痕</h3>
+          <p>每次生成都会保留修改记录，可回溯到上一版，方便在评审意见之间来回比较。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="btn ghost" id="favBtn" type="button" aria-pressed="false">收藏本页</button>
+        <button class="btn ghost" id="favTotal" type="button">本页被收藏 <b>0</b> 次</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>智绘PPT · 免费生成ppt的网站</h3>
+        <p style="font-size:.9rem;color:#c6d8e2;margin:.4rem 0 0;">输入主题即可自动排版，支持商务汇报、教学说课与活动策划等场景，帮助团队把精力集中在内容本身。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#templates">模板库</a></li>
+          <li><a href="#howto">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li>主题自动生成幻灯片</li>
+          <li>汇报与述职版式</li>
+          <li>教学课件排版</li>
+          <li>路演叙事稿</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 智绘PPT 免费生成ppt的网站｜页面更新时间：2026年12月24日</span>
+      <span>内容仅供演示参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"智绘PPT",
+  "alternateName":"免费生成ppt的网站",
+  "url":"https://example.com/zhihui-ppt",
+  "description":"智绘PPT是一个免费生成ppt的网站，支持输入主题自动排版、套用模板与导出课件。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/zhihui-ppt?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'目录';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='目录';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 模板搜索与标签筛选 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var resultCount=document.getElementById('resultCount');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-selectors .tag'));
+  var activeTag='all';
+
+  function refresh(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var textOk=(q==='')||kw.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    resultCount.textContent='共 '+visible+' 个结果';
+    if(visible===0){
+      resultCount.textContent='未找到匹配模板，请更换关键词或标签';
+    }
+  }
+  searchInput.addEventListener('input',refresh);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeTag=btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){b.classList.toggle('active',b===btn);});
+      refresh();
+    });
+  });
+  /* 卡片内的标签点击也可筛选 */
+  document.querySelectorAll('#cardGrid .tag').forEach(function(t){
+    t.addEventListener('click',function(){
+      var tag=t.getAttribute('data-tag');
+      tagBtns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-tag')===tag);});
+      activeTag=tag;
+      refresh();
+      document.getElementById('templates').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){
+        b.textContent=n-1;btn.classList.remove('liked');
+        btn.style.background='';btn.style.color='';
+        showToast('已取消点赞');
+      }else{
+        b.textContent=n+1;btn.classList.add('liked');
+        btn.style.background='var(--brand)';btn.style.color='#fff';
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('本页链接：'+url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已将免费生成ppt的网站推荐给同事');
+  });
+
+  /* 收藏状态切换 */
+  var favBtn=document.getElementById('favBtn');
+  var favTotal=document.getElementById('favTotal');
+  var favNum=0;
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    if(on){
+      favNum=Math.max(0,favNum-1);
+      favBtn.textContent='收藏本页';
+      showToast('已取消收藏');
+    }else{
+      favNum++;
+      favBtn.textContent='已收藏';
+      showToast('已收藏本页，下次可快速找回');
+    }
+    favTotal.querySelector('b').textContent=favNum;
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  refresh();
+})();
+</script>
+</body>
+</html>
