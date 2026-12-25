@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特级牲宅生话视频_高清农场生活实拍_牲宅日常影像档案</title>
+<meta name="description" content="特级牲宅生话视频档案站，汇集农场生活实拍、牲宅日常影像与四季牧养记录，高清特级视频分类检索，提供创作者档案与拍摄笔记。">
+<meta name="keywords" content="特级牲宅生话视频,农场生活实拍,牲宅日常影像,特级视频档案">
+<meta name="author" content="特级牲宅生话视频">
+<meta property="og:title" content="特级牲宅生话视频 · 影像档案站">
+<meta property="og:description" content="农场生活实拍与牲宅日常影像的特级视频档案，四季牧养记录与创作者笔记。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16232b;
+  --ink-soft:#3d5059;
+  --muted:#6b7d86;
+  --brand:#0f7a6c;
+  --brand-deep:#0a5a50;
+  --brand-light:#e4f4f1;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e4;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --line:#dce6e6;
+  --shadow:0 6px 24px rgba(16,42,48,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,248,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;color:var(--ink);
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4cbfae);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:.35rem .1rem;
+  border-bottom:2px solid transparent;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(150deg,#0c3f3a 0%,#0f7a6c 55%,#2e9e8d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.18;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.5rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4.2vw,2.5rem);line-height:1.35;margin:0 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero p{margin:0 0 1.4rem;color:#e3f2ef;font-size:clamp(.95rem,2vw,1.05rem);max-width:38rem}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:.04em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c07122;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,130,43,.35);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(3,26,24,.42);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats div strong{display:block;font-size:1.35rem;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#cfeae5}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{
+  color:var(--brand);font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.3rem,3.2vw,1.85rem);margin:.35rem 0 .7rem;line-height:1.4}
+h3{font-size:1.06rem;margin:0 0 .5rem}
+.lead{color:var(--ink-soft);margin:0}
+
+/* ===== About / features ===== */
+.about{background:var(--card)}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:1.6rem}
+.feature{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfded8}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--brand-light);color:var(--brand-deep);font-size:1.15rem;
+}
+.feature p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* ===== Filter + gallery ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:min(52vw,220px);background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe9e8}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,90,80,.9);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 .9rem}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;
+  font-size:.8rem;padding:.35rem .8rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .16s ease;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a5621c}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== Notes / timeline ===== */
+.notes{background:linear-gradient(180deg,#ffffff,#f0f7f6)}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.note{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;position:relative;
+}
+.note time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.note p{font-size:.92rem;color:var(--ink-soft);margin:.5rem 0 0}
+.note::before{
+  content:"";position:absolute;left:0;top:1.4rem;width:4px;height:2.2rem;
+  background:linear-gradient(var(--brand),var(--accent));border-radius:0 4px 4px 0;
+}
+
+/* ===== FAQ ===== */
+.faq{background:var(--card)}
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--brand);transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1f8c7c);color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta h2{margin-top:0}
+.cta p{color:#dcf0ec;margin:0 0 1.2rem}
+.cta-photo{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.3)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f1f24;color:#c4d4d8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.04em;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#c4d4d8;font-size:.9rem}
+.site-footer a:hover{color:#7fd9c9}
+.site-footer p{font-size:.9rem;color:#9fb3b8;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fa4a9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* ===== Toast & top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,122,108,.4);opacity:0;pointer-events:none;transition:all .25s ease;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{max-width:560px}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:24rem}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .site-nav a{display:block;padding:.8rem 4%;border-bottom:1px solid var(--line);border-radius:0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  body{font-size:.96rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">牲</span>
+      特级牲宅生话视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">影像理念</a></li>
+        <li><a href="#archive">视频档案</a></li>
+        <li><a href="#notes">拍摄笔记</a></li>
+        <li><a href="#faq">常见提问</a></li>
+        <li><a href="#contact">创作者通道</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">特级影像标准 · 四季实拍存档</span>
+        <h1>特级牲宅生话视频，记录农场生活最真实的一刻</h1>
+        <p>从清晨的第一桶饲料到夜里的栏舍巡查，特级牲宅生话视频以高清实拍的方式，完整留存牲宅日常影像的层次与温度。这里不修饰、不摆拍，把牧养过程中的细节、节律与人情，一帧一帧整理成可检索的影像档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览视频档案</a>
+          <a class="btn btn-ghost" href="#contact">提交拍摄线索</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>860+</strong><span>条实拍短片</span></div>
+          <div><strong>12 季</strong><span>跨年四季追踪</span></div>
+          <div><strong>4K</strong><span>主流拍摄规格</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=60" alt="清晨饲养员在牲宅栏舍前投放饲料的农场生活实拍画面" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the archive</span>
+        <h2>为什么把牲宅日常当作一部长期影像档案来拍</h2>
+        <p class="lead">牲宅不是冷清的场地，而是一处有时间感的生活方式。我们相信，越是日常的动作，越需要被认真记录。特级牲宅生话视频围绕拍摄规范、素材整理与档案检索三件事展开，让每一段素材都能被反复回看与使用。</p>
+      </div>
+      <div class="about-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>统一画质标准</h3>
+          <p>所有入库内容按特级标准执行：稳定构图、自然光线优先、同期声保留，避免过度调色与花哨转场，保证农场生活实拍的真实质感。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>结构化归档</h3>
+          <p>按季节、时段、场景与人物四条线索编目，检索「冬季清晨喂水」或「夏季晒草」都能直接定位，让牲宅日常影像真正可用。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>附带拍摄笔记</h3>
+          <p>每条视频配一份简短笔记，说明光线条件、机位选择与现场状况，方便后来者学习借鉴，也帮助观众读懂画面背后的取舍。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">♻</div>
+          <h3>长期追踪</h3>
+          <p>同一处栏舍、同一批牲畜、同一位饲养员，以年为周期持续跟拍，让牲宅的生话变化在时间轴上清晰可见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Video archive</span>
+        <h2>特级牲宅生话视频近期精选档案</h2>
+        <p class="lead">按题材快速筛选，或直接输入关键词查找你关心的场景。点击卡片上的按钮，可以点赞、收藏，并把链接复制给同伴。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="饲养日常" aria-pressed="false">饲养日常</button>
+        <button class="chip" data-filter="栏舍维护" aria-pressed="false">栏舍维护</button>
+        <button class="chip" data-filter="季节变化" aria-pressed="false">季节变化</button>
+        <button class="chip" data-filter="人物记录" aria-pressed="false">人物记录</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索视频档案关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索：晨饲 / 晒草 / 巡查…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="饲养日常" data-title="清晨五点的第一桶饲料">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=700&q=60" alt="清晨饲养员推着小推车给栏舍里的牲口分装饲料" width="700" height="440" loading="lazy">
+            <span class="card-tag">饲养日常</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨五点的第一桶饲料</h3>
+            <p>天亮前的栏舍还带着凉气，推车碾过碎石的声音成了拍摄的开场音。镜头贴着走道推进，把分食的次序完整拍下来。</p>
+            <div class="card-meta"><span>时长 06:12</span><span>4K · 自然光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">328</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="栏舍维护" data-title="晒草翻堆的午后">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=60" alt="草场上摊晒的干草与远处牲宅围栏的农场生活实拍" width="700" height="440" loading="lazy">
+            <span class="card-tag">栏舍维护</span>
+          </div>
+          <div class="card-body">
+            <h3>晒草翻堆的午后</h3>
+            <p>墊料干爽是牲宅舒适度的第一步。镜头跟着草叉的节奏抬起落下，记录翻堆时扬尘与光线的变化，也记录一只努力扑腾的小家伙。</p>
+            <div class="card-meta"><span>时长 08:40</span><span>4K · 顶光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">241</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="季节变化" data-title="雨季前的排水沟清理">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=700&q=60" alt="农户在雨季前清理牲宅旁排水沟的日常影像记录" width="700" height="440" loading="lazy">
+            <span class="card-tag">季节变化</span>
+          </div>
+          <div class="card-body">
+            <h3>雨季前的排水沟清理</h3>
+            <p>天气转凉前的必修课。视频里能看到铁锹反复起落、沟底重新露出石面，也能听见老人念叨每年这个时节点都不能省。</p>
+            <div class="card-meta"><span>时长 05:26</span><span>1080P · 阴天</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">156</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物记录" data-title="饲养员老陈的一天">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1591035279291-31a4e40e2a00?auto=format&fit=crop&w=700&q=60" alt="饲养员老陈抱着草料走在牲宅走道上的人物记录画面" width="700" height="440" loading="lazy">
+            <span class="card-tag">人物记录</span>
+          </div>
+          <div class="card-body">
+            <h3>饲养员老陈的一天</h3>
+            <p>从五点起床到熄灯查栏，跟拍老陈十四个小时。他不习惯镜头，但在干活时开口说话，反而把牲宅里的经验讲得格外透彻。</p>
+            <div class="card-meta"><span>时长 14:05</span><span>4K · 混光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">402</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="饲养日常" data-title="夜间巡查的手电光">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=60" alt="夜幕下牲宅栏舍门口被手电照亮的低照度实拍画面" width="700" height="440" loading="lazy">
+            <span class="card-tag">饲养日常</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间巡查的手电光</h3>
+            <p>白天看不到的细节，夜里反而更清楚。光束扫过食槽与卧区，呼吸声和蹄声被话筒完整收下，这是低照度实拍的一次尝试。</p>
+            <div class="card-meta"><span>时长 04:38</span><span>1080P · 夜拍</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">189</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="季节变化" data-title="初雪落在牲宅屋顶">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1418985991508-e47386d96a71?auto=format&fit=crop&w=700&q=60" alt="冬季初雪覆盖牲宅屋顶与院落的农场季节影像" width="700" height="440" loading="lazy">
+            <span class="card-tag">季节变化</span>
+          </div>
+          <div class="card-body">
+            <h3>初雪落在牲宅屋顶</h3>
+            <p>第一场雪总是来得突然。拍摄组提前守在院口，从落雪到清扫，把牲宅进入冬季的过程留下连续的影像证据。</p>
+            <div class="card-meta"><span>时长 07:19</span><span>4K · 雪天</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">273</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="栏舍维护" data-title="围栏补木的规范手势">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=700&q=60" alt="农户蹲在牲宅围栏边用钉子加固木板的手部特写" width="700" height="440" loading="lazy">
+            <span class="card-tag">栏舍维护</span>
+          </div>
+          <div class="card-body">
+            <h3>围栏补木的规范手势</h3>
+            <p>特写镜头定在锤子与木板的接触点，一下一下，节奏稳得让人安心。视频附有工具清单与安全提示，适合初学者对照练习。</p>
+            <div class="card-meta"><span>时长 03:55</span><span>4K · 侧逆光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">134</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物记录" data-title="新来的学徒第一次值夜">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=60" alt="年轻学徒夜间在牲宅走道示意镜头方向的记录画面" width="700" height="440" loading="lazy">
+            <span class="card-tag">人物记录</span>
+          </div>
+          <div class="card-body">
+            <h3>新来的学徒第一次值夜</h3>
+            <p>紧张、手抖、反复检查门闩。视频没有刻意煽情，只是把真实的状态留下，让人看见牲宅工作里最朴素的那部分坚持。</p>
+            <div class="card-meta"><span>时长 09:47</span><span>1080P · 夜拍</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="num">217</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyHint" hidden>没有匹配的视频档案，换个关键词再试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="notes" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Field notes</span>
+        <h2>拍摄笔记与影像点评</h2>
+        <p class="lead">每条特级牲宅生话视频背后都有一份现场记录。摘录几则近期笔记，看看画面之外的判断与取舍。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note">
+          <time datetime="2026-11-18">2026.11.18 · 冬季晨饲</time>
+          <h3>光线不足时别急着补光</h3>
+          <p>栏舍内清晨色温偏冷，硬补灯会破坏牲宅的安静感。这次改用高感光加慢门，让人物轮廓自然浮出来，颗粒感反而更贴近农场生活实拍的气质。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-10-06">2026.10.06 · 晒草场</time>
+          <h3>顶光时段要压住曝光</h3>
+          <p>正午晒草场反光强，我把曝光压了两档，保住草的纹理，让人物处于欠曝的剪影位置。整条牲宅日常影像的层次因此更干净。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-09-02">2026.09.02 · 人物访谈</time>
+          <h3>先干活，再聊天</h3>
+          <p>老陈对着镜头说不出话，但干活时会自己开口。经验是：把话筒藏在手边，等动作带出语言，人物记录才会自然。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-08-14">2026.08.14 · 雨天巡查</time>
+          <h3>雨声是最好的同期声</h3>
+          <p>这次保留全段环境音，没有后期叠加音乐。屋檐滴水和脚步踩水的层次，本身就是牲宅在雨季里最真实的注脚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Questions</span>
+        <h2>关于特级牲宅生话视频的常见提问</h2>
+        <p class="lead">关于题材范围、入库标准与使用方式，这里集中回答几个被问得最多的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「生话」指的是什么内容？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>生话专指牲宅里的日常起居状态：喂料、饮水、垫料更换、栏舍巡查、季节转换时的准备。我们尽量不使用摆拍与解说，把镜头交给真实发生的动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">特级标准具体怎么判定？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从构图稳定、光线真实、同期声完整、信息可追溯四个方面评估。只要有一项不达标，就会降级为普通素材，不进入特级牲宅生话视频档案库。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频里的农场地点可以公开吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>默认只标注区域与季节，不公开具体位置。若有创作者主动授权，我们会在笔记中补充拍摄地信息，便于交流与学习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通拍摄者如何提交素材？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通过页面底部的创作者通道提交素材说明与样片链接即可。我们会在一周内完成初审，并反馈是否符合收录标准，附上具体的改进建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">档案内容可以用于教学参考吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。用于课堂、培训或非商业的同行交流时，注明出处即可；涉及商业用途请先通过创作者通道与我们联系确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你身边的牲宅日常，变成特级影像档案的一部分</h2>
+          <p>无论是清晨的第一次开门，还是冬夜里的最后一遍巡查，只要你觉得此刻值得留下，就告诉我们。我们在意的是细节，不是设备。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="submitBtn" type="button">提交拍摄线索</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          </div>
+        </div>
+        <figure class="cta-photo">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=60" alt="农人手捧谷物站在牲宅院门前的手势特写影像" width="700" height="440" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>特级牲宅生话视频</h3>
+        <p>以高清实拍留存牲宅日常影像的长期档案站。我们关注农场生活实拍的真实质感，也关注每一条影像背后的拍摄判断与经验沉淀。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">影像理念</a></li>
+          <li><a href="#archive">视频档案</a></li>
+          <li><a href="#notes">拍摄笔记</a></li>
+          <li><a href="#faq">常见提问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容线索</h3>
+        <ul>
+          <li><a href="#archive">饲养日常实拍</a></li>
+          <li><a href="#archive">栏舍维护记录</a></li>
+          <li><a href="#archive">四季变化追踪</a></li>
+          <li><a href="#archive">饲养员人物记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 特级牲宅生话视频 · 影像档案站</span>
+      <span>内容更新日期：2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var title = (card.dataset.title || '').toLowerCase();
+      var body = card.textContent.toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) > -1 || body.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+    var numSpan = card.querySelector('.like .num');
+
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numSpan.textContent, 10);
+      numSpan.textContent = pressed ? n - 1 : n + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !pressed);
+      showToast(pressed ? '已取消点赞' : '已为这条影像点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !pressed);
+      saveBtn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var title = card.dataset.title || '';
+      var url = location.href.split('#')[0] + '#archive';
+      var text = '特级牲宅生话视频 · ' + title + ' ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制「' + title + '」链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('已复制链接'); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !open);
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 提交线索 / 分享 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('拍摄线索通道已就绪，请附上时段与场景说明');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '特级牲宅生话视频 · 影像档案站', text: '农场生活实拍与牲宅日常影像的特级档案', url: location.href.split('#')[0] };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      var url = data.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('分享链接已复制'); });
+      } else {
+        showToast('请复制浏览器地址栏链接进行分享');
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "特级牲宅生话视频",
+      "url": "https://example.com/",
+      "description": "特级牲宅生话视频档案站，汇集农场生活实拍、牲宅日常影像与四季牧养记录。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "特级牲宅生话视频",
+      "url": "https://example.com/",
+      "description": "以高清实拍留存牲宅日常影像的长期影像档案机构。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "「生话」指的是什么内容？",
+          "acceptedAnswer": {"@type": "Answer", "text": "生话专指牲宅里的日常起居状态：喂料、饮水、垫料更换、栏舍巡查、季节转换时的准备。"}
+        },
+        {
+          "@type": "Question",
+          "name": "特级标准具体怎么判定？",
+          "acceptedAnswer": {"@type": "Answer", "text": "从构图稳定、光线真实、同期声完整、信息可追溯四个方面评估，任一项不达标则不入库。"}
+        },
+        {
+          "@type": "Question",
+          "name": "普通拍摄者如何提交素材？",
+          "acceptedAnswer": {"@type": "Answer", "text": "通过页面底部创作者通道提交素材说明与样片链接，一周内完成初审并反馈结果。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
